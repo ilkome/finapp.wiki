@@ -1,6 +1,6 @@
 Change 
 ```bash
-"cross-env NUXT_HOST=0.0.0.0 nuxi dev"
+cross-env NUXT_HOST=0.0.0.0 nuxi dev
 ```
 to
 ```bash
